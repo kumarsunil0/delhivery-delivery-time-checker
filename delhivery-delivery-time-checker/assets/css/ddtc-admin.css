@@ -1,0 +1,95 @@
+.ddtc-admin-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+	gap: 24px;
+	align-items: start;
+	margin-top: 16px;
+}
+
+@media (max-width: 1024px) {
+	.ddtc-admin-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.ddtc-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.ddtc-card h2 {
+	margin-top: 0;
+	font-size: 15px;
+	border-bottom: 1px solid #f0f0f1;
+	padding-bottom: 8px;
+}
+
+.ddtc-card code {
+	display: block;
+	padding: 8px 10px;
+	background: #f6f7f7;
+	border-radius: 3px;
+	word-break: break-all;
+}
+
+.ddtc-mt {
+	margin-top: 12px;
+}
+
+.ddtc-inline-field {
+	margin-top: 10px;
+}
+
+.ddtc-zone-table th,
+.ddtc-zone-table td {
+	padding: 10px 12px;
+	vertical-align: middle;
+}
+
+.ddtc-test-form {
+	display: flex;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.ddtc-test-form input {
+	max-width: 160px;
+}
+
+.ddtc-test-result {
+	margin-top: 10px;
+	font-size: 13px;
+}
+
+.ddtc-test-box {
+	padding: 10px 12px;
+	border-radius: 4px;
+	border-left: 4px solid #2271b1;
+	background: #f6f7f7;
+}
+
+.ddtc-test-box.is-success {
+	border-left-color: #00a32a;
+	background: #edfaef;
+}
+
+.ddtc-test-box.is-error {
+	border-left-color: #d63638;
+	background: #fcf0f1;
+}
+
+.ddtc-test-box ul {
+	margin: 6px 0 0 18px;
+	list-style: disc;
+}
+
+.ddtc-cache-status {
+	display: inline-block;
+	margin-left: 8px;
+	color: #00a32a;
+	font-weight: 500;
+}
